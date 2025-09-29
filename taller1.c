@@ -49,7 +49,6 @@ int main()
 
 
     printf("Ingrese el nombre del producto:\n");
-    getchar();
     fgets(Nombre, 50, stdin);
 
 
@@ -138,3 +137,4 @@ int main()
 
     
 }
+
